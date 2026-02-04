@@ -3,5 +3,5 @@ import pandas as np
 import matplotlib as plt
 import matplotlib.pyplot as plt
 import io
-import 
+import pandas_flavor
 
